@@ -139,60 +139,74 @@
         <img src="images/fv.meal.png" alt="食事" />
         <img src="images/fv.hot.png" alt="温泉" />
       </div>
-      <h1 class="mv-title">
-        <span>静寂と灯りに包まれる</span>
-        <span>大人の隠れ家</span>
-      </h1>
+
+      <div class="mv-copy">
+        <h1 class="mv-title">
+          <span>静寂と灯りに包まれる</span>
+          <span>大人の隠れ宿</span>
+        </h1>
+        <p class="mv-lead" lang="en">
+          A serene hideaway, embraced by gentle light.
+        </p>
+      </div>
+
+      <a class="mv-scroll" href="#concept">Scroll</a>
     </section>
 
-    <section class="reserve">
-      <p class="reserve-note">
-        <span>最低価格保証 公式サイトからのご予約が最もお得</span>
-      </p>
-
+    <section class="reserve" aria-label="空室検索">
       <form class="reserve-form">
-        <p class="reserve-title">宿泊日</p>
-
-        <div class="reserve-item">
-          <label for="date">日程</label>
-          <input type="date" id="date" />
+        <div class="reserve-note">
+          <p class="reserve-badge"><span>BEST PRICE</span></p>
+          <p class="reserve-note-text">
+            公式サイトからのご予約が最もお得です。
+          </p>
         </div>
 
-        <div class="reserve-item reserve-select">
-          <label for="room">客室</label>
-          <select id="room">
-            <option value="room1">1室</option>
-            <option value="room2">2室</option>
-            <option value="room3">3室</option>
-          </select>
-        </div>
+        <div class="reserve-fields">
+          <div class="reserve-item reserve-select reserve-date">
+            <label for="date">宿泊日</label>
+            <input type="date" id="date" />
+          </div>
 
-        <div class="reserve-item reserve-select">
-          <label for="people">人数</label>
-          <select id="people">
-            <option value="1">1人</option>
-            <option value="2">2人</option>
-            <option value="3">3人</option>
-          </select>
+          <div class="reserve-item reserve-select">
+            <label for="people">人数</label>
+            <select id="people">
+              <option value="1">1人</option>
+              <option value="2">2人</option>
+              <option value="3">3人</option>
+            </select>
+          </div>
+
+          <div class="reserve-item reserve-select">
+            <label for="room">客室数</label>
+            <select id="room">
+              <option value="room1">1室</option>
+              <option value="room2">2室</option>
+              <option value="room3">3室</option>
+            </select>
+          </div>
         </div>
 
         <button class="reserve-button" type="submit">検索</button>
       </form>
     </section>
 
-    <section class="concept">
+    <section class="concept" id="concept">
       <img src="images/moon.png" alt="" class="concept-image fadein" />
       <p class="concept-note fadein">Concept</p>
       <h2 class="concept-title fadein">月灯りと<wbr />湯に包まれる贅沢</h2>
       <p class="concept-text fadein">
-        慌ただしい日常を離れ、心安らぐ特別なひとときを過ごしませんか。<br
+        山あいの豊かな自然に囲まれ、日常の喧騒を忘れてゆったりとした時間を過ごせる場所です。<br
           class="pc-only"
         />
-        豊かな自然と四季折々の美しい景色に包まれながら、心と身体を癒やす温泉をご堪能いただけます。
+        春には新緑、夏には青々とした木々、秋には美しい紅葉、冬には澄んだ空気と静かな景色など、<br
+          class="pc-only"
+        />
+        四季折々の表情を楽しむことができます。
       </p>
 
       <p class="concept-text fadein">
-        月明かりの下で過ごす静かな夜、澄んだ空気に包まれる朝。大切な人と、ここでしか味わえない贅沢な時間をお楽しみください。
+        自然あふれる田舎の原風景と心地よい空間が広がり、訪れる人々に特別な体験をお届けします。
       </p>
     </section>
 
@@ -201,9 +215,9 @@
         <img src="images/room1.jpg" alt="客室" />
         <img src="images/meal.jpg" alt="食事" />
         <img src="images/room2.jpg" alt="和室" />
-        <img src="images/room1.jpg" alt="客室" />
-        <img src="images/meal.jpg" alt="食事" />
-        <img src="images/room2.jpg" alt="和室" />
+        <img src="images/room1.jpg" alt="客室" aria-hidden="true" />
+        <img src="images/meal.jpg" alt="食事" aria-hidden="true" />
+        <img src="images/room2.jpg" alt="和室" aria-hidden="true" />
       </div>
     </section>
 
