@@ -2278,3 +2278,219 @@ button:focus-visible {
     display: none;
   }
 }
+
+/* =========================================================
+   実機確認後の調整
+   ========================================================= */
+/* アクセス：縦線と文字を離す。線のない「所在地」も文字の位置をそろえる */
+.access__row {
+  padding-left: 0.24rem;
+  border-left: 1px solid transparent;
+}
+.access__row--line {
+  border-left-color: rgba(244, 239, 232, 0.3);
+}
+
+/* PC：お知らせ欄の右端を「ご予約へ」ボタンの右端（ヘッダーの右余白）にそろえる */
+@media (min-width: 1024px) {
+  .fv__info {
+    right: 0.44rem;
+    width: 5.2rem;
+  }
+}
+/* お知らせは一段控えめにし、キャッチコピーを主役に */
+.fv__info-label {
+  padding: 0.04rem 0.18rem 0.03rem;
+  font-size: 0.12rem;
+  letter-spacing: 0.12em;
+  color: var(--gold);
+}
+.fv__info-body {
+  padding: 0.06rem 0.18rem 0.07rem;
+  font-size: 0.13rem;
+  color: var(--text-body);
+}
+.fv__info-body time {
+  margin-right: 0.24rem;
+}
+
+@media (max-width: 1023px) {
+  .access__row {
+    padding-left: 0.16rem;
+  }
+
+  /* SP：左にメニュー、右端に「ご予約へ」（HTMLの並び順どおり） */
+  .header__btn {
+    order: 0;
+  }
+
+  /* SP：お知らせを小さく */
+  .fv__info-label {
+    padding: 0.04rem 0.14rem 0.02rem;
+    font-size: 0.11rem;
+  }
+  .fv__info-body {
+    padding: 0.05rem 0.14rem 0.07rem;
+    font-size: 0.12rem;
+  }
+
+  /* SP：客室・食事・温泉の説明文。リード文を大きく太く、本文は一段小さく控えめに */
+  .rooms__intro-text .lead,
+  .cuisine__text .lead,
+  .onsen__body .lead {
+    font-size: 0.2rem;
+    font-weight: 500;
+    line-height: 1.65;
+  }
+  .onsen__body .lead {
+    font-size: 0.18rem; /* 1行に収まる大きさ */
+  }
+  .rooms__intro-text .body-text,
+  .cuisine__text .body-text,
+  .onsen__body .body-text {
+    margin-top: 0.22rem;
+    font-size: 0.14rem;
+    line-height: 2.05;
+  }
+
+  /* SP：セクションごとの余白を広げる */
+  .concept__inner {
+    padding-top: 1.1rem;
+    padding-bottom: 1.2rem;
+  }
+  .rooms {
+    padding: 1.2rem 0 1.3rem;
+  }
+  .rooms::before {
+    top: 0.34rem;
+  }
+  .cuisine {
+    padding-bottom: 1.3rem;
+  }
+  .cuisine::after {
+    bottom: 0.38rem;
+  }
+  .onsen {
+    padding-bottom: 1.3rem;
+  }
+  .plan {
+    padding: 1.2rem 0 1.3rem;
+  }
+  .access {
+    padding: 1.2rem 0 1.3rem;
+  }
+}
+/* PCだけ／SPだけで改行する位置 */
+.sp-br {
+  display: none;
+}
+@media (max-width: 1023px) {
+  .sp-br {
+    display: inline;
+  }
+  .pc-br {
+    display: none;
+  }
+}
+
+/* =========================================================
+   宿泊プランの金額まわり
+   「1名様1泊」は小さく控えめに、金額は数字の幅をそろえてはっきりと、「〜」は小さく添える
+   ========================================================= */
+.plan-card__price {
+  align-items: baseline;
+  gap: 0.14rem;
+  padding-bottom: 0.08rem;
+  border-bottom: 1px solid var(--gold-dark);
+  line-height: 1.2;
+}
+.plan-card__price small {
+  color: var(--ink-sub);
+  letter-spacing: 0.08em;
+}
+.plan-card__yen {
+  font-variant-numeric: tabular-nums lining-nums;
+  letter-spacing: 0.03em;
+}
+.plan-card__from {
+  margin-left: -0.1rem; /* 金額のすぐ後ろに寄せる */
+  font-size: 0.55em;
+  color: var(--ink-sub);
+}
+/* 口コミ・説明は文節で折り返し、「た。」だけが次の行に落ちないように */
+.plan-card__desc,
+.plan-card__comment {
+  word-break: auto-phrase;
+}
+
+/* =========================================================
+   SP：客室・食事・温泉の文章を「大・中・中」に
+   大＝見出し ／ 中＝リード文（太め・金色を帯びた白）／ 中＝本文（細め・控えめな白）
+   ========================================================= */
+@media (max-width: 1023px) {
+  .rooms__intro-text .lead,
+  .cuisine__text .lead,
+  .onsen__body .lead {
+    font-size: 0.18rem;
+    font-weight: 500;
+    line-height: 1.7;
+    letter-spacing: 0.08em;
+  }
+  .onsen__body .lead {
+    font-size: 0.17rem;
+    letter-spacing: 0.04em;
+  }
+  .rooms__intro-text .body-text,
+  .cuisine__text .body-text,
+  .onsen__body .body-text {
+    margin-top: 0.2rem;
+    font-size: 0.15rem;
+    line-height: 2;
+    letter-spacing: 0.05em;
+    /* 文節で折り返し、「す。」だけが次の行に落ちないように */
+    word-break: auto-phrase;
+  }
+  .plan-card__price {
+    gap: 0.1rem;
+  }
+  .plan-card__from {
+    margin-left: -0.07rem;
+  }
+}
+/* 小さめのPC（1024〜1199px）：全体が縮んで10px前後になる文字を11pxにそろえる */
+@media (min-width: 1024px) and (max-width: 1199px) {
+  .fv__en,
+  .fv__info-label,
+  .fv__info-body,
+  .sec-title__en,
+  .rating__count,
+  .plan-card__tag,
+  .plan-card__desc,
+  .plan-card__stars,
+  .plan-card__comment,
+  .plan-card__user,
+  .plan-card__price small,
+  .benefit li,
+  .access__gmap,
+  .access__info dt,
+  .access__info dd,
+  .footer__catch,
+  .footer__address,
+  .footer__hours,
+  .footer__btn,
+  .footer__nav a,
+  .footer__copy {
+    font-size: 11px;
+  }
+}
+@media (min-width: 1024px) and (max-width: 1199px) {
+  .fv__info {
+    width: 6.3rem;
+  }
+}
+@media (min-width: 1024px) and (max-width: 1199px) {
+  .benefit__title small,
+  .footer__copy small {
+    font-size: 11px;
+  }
+}
