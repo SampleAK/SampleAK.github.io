@@ -1,0 +1,894 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#000d1d" />
+    <title>月明かりの宿 湯の杜｜静寂と灯りに包まれる大人の隠れ宿</title>
+    <meta
+      name="description"
+      content="大分県由布市湯布院町の温泉旅館「月明かりの宿 湯の杜」。露天風呂付客室、四季の会席料理、源泉かけ流しの湯で、何もしない贅沢をお過ごしください。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;600&family=Shippori+Mincho:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <!-- SNSで共有されたときの表示 -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="月明かりの宿 湯の杜" />
+    <meta
+      property="og:title"
+      content="月明かりの宿 湯の杜｜静寂と灯りに包まれる大人の隠れ宿"
+    />
+    <meta
+      property="og:description"
+      content="大分県由布市湯布院町の温泉旅館。露天風呂付客室、四季の会席料理、源泉かけ流しの湯で、何もしない贅沢をお過ごしください。"
+    />
+    <meta property="og:image" content="images/hero-fv.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- ファーストビューの写真を先に読み込み、表示を速く -->
+    <link
+      rel="preload"
+      as="image"
+      href="images/hero-fv.webp"
+      type="image/webp"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- ========== ヘッダー ========== -->
+    <header class="header" id="header">
+      <a href="#top" class="header__logo"
+        ><img
+          src="images/logo.png"
+          alt="月明かりの宿 湯の杜"
+          width="150"
+          height="50"
+      /></a>
+      <div class="header__right">
+        <button
+          class="header__menu"
+          id="menuOpen"
+          aria-controls="gnav"
+          aria-expanded="false"
+        >
+          <span class="header__menu-icon" aria-hidden="true"
+            ><span></span><span></span
+          ></span>
+          メニュー
+        </button>
+        <a href="../tsukiakari-lower/reserve.html" class="btn-red header__btn"
+          >ご予約へ</a
+        >
+      </div>
+    </header>
+
+    <!-- ========== メニュー（オーバーレイ） ========== -->
+    <div class="gnav" id="gnav" aria-hidden="true">
+      <div class="gnav__photo"></div>
+      <nav class="gnav__content">
+        <p class="gnav__label">Content</p>
+        <ul class="gnav__list">
+          <li>
+            <a href="#top">トップページ<span>Top</span></a>
+          </li>
+          <li>
+            <a href="#concept">宿について<span>About</span></a>
+          </li>
+          <li>
+            <a href="#rooms">お部屋<span>Room</span></a>
+          </li>
+          <li>
+            <a href="#cuisine">お食事<span>Restaurant</span></a>
+          </li>
+          <li>
+            <a href="#onsen">お風呂<span>Hot Spring</span></a>
+          </li>
+          <li>
+            <a href="#access">アクセス<span>Access</span></a>
+          </li>
+        </ul>
+      </nav>
+      <div class="gnav__info">
+        <button
+          class="gnav__close"
+          id="menuClose"
+          aria-label="メニューを閉じる"
+        ></button>
+        <div class="gnav__brand">
+          <img
+            loading="lazy"
+            decoding="async"
+            src="images/logo.png"
+            alt="月明かりの宿 湯の杜"
+            width="180"
+            height="60"
+          />
+          <p>自然に抱かれ、心休まる湯宿。</p>
+        </div>
+        <p class="gnav__label">Access</p>
+        <p class="gnav__address">
+          〒879-5102<br />大分県由布市湯布院町川上 2178-1
+        </p>
+        <a
+          href="https://maps.google.com/?q=大分県由布市湯布院町川上2178-1"
+          target="_blank"
+          rel="noopener"
+          class="gnav__map"
+          >Google Maps</a
+        >
+        <a
+          href="../tsukiakari-lower/reserve.html"
+          class="gnav__btn gnav__btn--primary"
+          >宿泊予約</a
+        >
+        <a href="../tsukiakari-lower/reserve.html" class="gnav__btn"
+          >宿泊キャンセル</a
+        >
+      </div>
+    </div>
+
+    <main id="top">
+      <!-- ========== FV ========== -->
+      <section class="fv">
+        <div class="fv__bg"></div>
+        <div class="fv__copy">
+          <h1 class="fv__title">
+            <span class="fv__title-sub">静寂と灯りに包まれる</span>
+            <span class="fv__title-main">大人の隠れ宿</span>
+          </h1>
+          <p class="fv__en">A serene hideaway, embraced by gentle light.</p>
+        </div>
+        <a href="../tsukiakari-lower/news.html" class="fv__info">
+          <p class="fv__info-label">Information</p>
+          <p class="fv__info-body">
+            <time datetime="2026-12-25">2026.12.25</time
+            >年末年始の営業およびご予約についてご案内いたします。
+          </p>
+        </a>
+      </section>
+
+      <!-- ========== コンセプト ========== -->
+      <section class="concept" id="concept">
+        <div class="concept__bg"></div>
+        <div class="concept__inner">
+          <img
+            loading="lazy"
+            decoding="async"
+            class="concept__img concept__img--lobby js-fade"
+            src="images/lobby.png"
+            alt="灯りがともるロビー"
+            width="792"
+            height="446"
+          />
+          <h2 class="concept__catch js-fade">
+            <span>何もしない贅沢を</span>
+            <span>あなたに</span>
+          </h2>
+          <div class="concept__text js-fade">
+            <p>
+              日が落ちて、ひとつ、またひとつ灯りがともる。<br />聞こえてくるのは、湯の音と葉ずれだけ。
+            </p>
+            <p>
+              急がなくていい。何もしなくていい。<br />月がのぼるのを待ちながら、<br />心がほどけていく夜を、どうぞ。
+            </p>
+          </div>
+          <img
+            loading="lazy"
+            decoding="async"
+            class="concept__img concept__img--onsen js-fade"
+            src="images/concept-onsen.png"
+            alt="月夜の露天風呂"
+            width="602"
+            height="339"
+          />
+          <img
+            loading="lazy"
+            decoding="async"
+            class="concept__img concept__img--food js-fade"
+            src="images/concept-food.png"
+            alt="お部屋でいただく夕食"
+            width="442"
+            height="249"
+          />
+        </div>
+      </section>
+
+      <!-- ========== 客室 ========== -->
+      <section class="rooms" id="rooms">
+        <div class="container">
+          <div class="rooms__intro">
+            <div class="rooms__intro-text">
+              <h2 class="sec-title js-fade">
+                客室<span class="sec-title__en" aria-hidden="true"
+                  >Guest Rooms</span
+                >
+              </h2>
+              <p class="lead js-fade">静寂に包まれ、心ほどけるひととき。</p>
+              <p class="body-text js-fade">
+                窓の向こうに広がる四季折々の風景。<br />木の温もりと柔らかな灯りが、心を優しく包み込みます。<br />日常の喧騒を離れ、思い思いの時間をお過ごしください。
+              </p>
+              <a
+                href="../tsukiakari-lower/rooms.html"
+                class="link-arrow js-fade"
+                >客室について</a
+              >
+            </div>
+            <img
+              loading="lazy"
+              decoding="async"
+              class="rooms__main-img js-fade"
+              src="images/room-main.png"
+              alt="露天風呂付客室のテラス"
+              width="479"
+              height="788"
+            />
+          </div>
+
+          <div class="rooms__list">
+            <article class="room-card js-fade">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="images/room-takimi.png"
+                alt="滝を望む露天風呂付特別室"
+                width="510"
+                height="380"
+              />
+              <h3 class="heading-bar">露天風呂付特別室</h3>
+              <p class="body-text">
+                四季折々の景色を眺めながら、専用の露天風呂で心ゆくまで寛ぐ。<br />木々のざわめきと水の音に耳を傾け、<br />日常を忘れる特別な時間をお愉しみください。
+              </p>
+            </article>
+            <article class="room-card room-card--right js-fade">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="images/room-washitsu.png"
+                alt="紅葉を望む本間和室"
+                width="510"
+                height="380"
+              />
+              <h3 class="heading-bar">本間和室</h3>
+              <p class="body-text">
+                畳の香りと柔らかな灯りが織りなす、落ち着きのある和の空間。<br />窓の向こうに広がる自然を感じながら、<br />ゆったりと流れる時間をお過ごしください。
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== 食事 ========== -->
+      <section class="cuisine" id="cuisine">
+        <div class="container">
+          <div class="cuisine__intro">
+            <div class="cuisine__text">
+              <h2 class="sec-title js-fade">
+                食事<span class="sec-title__en" aria-hidden="true"
+                  >Cuisine</span
+                >
+              </h2>
+              <p class="lead js-fade">
+                四季折々の恵みを贅沢に取り入れた<br />会席料理
+              </p>
+              <p class="body-text js-fade">
+                新鮮な海の幸と山の幸を一品一品丁寧に仕立て、<br />彩り・香り・味わいのすべてで五感を満たします。<br />そして、炭火で焼き上げる逸品や繊細な小鉢の数々が、<br />特別なひとときをより一層引き立てます。
+              </p>
+              <a
+                href="../tsukiakari-lower/cuisine.html"
+                class="link-arrow js-fade"
+                >お食事について</a
+              >
+            </div>
+            <div class="cuisine__imgs js-fade">
+              <img
+                loading="lazy"
+                decoding="async"
+                class="cuisine__img-main"
+                src="images/kaiseki.jpg"
+                alt="季節の会席料理"
+                width="612"
+                height="344"
+              />
+              <img
+                loading="lazy"
+                decoding="async"
+                class="cuisine__img-sub"
+                src="images/wine.png"
+                alt="料理に合わせるワイン"
+                width="276"
+                height="185"
+              />
+            </div>
+          </div>
+
+          <h3 class="line-title js-fade">お食事処</h3>
+
+          <div class="dining">
+            <article class="dining__item js-fade">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="images/dining-private.png"
+                alt="個室食事処「宵月」"
+                width="565"
+                height="318"
+              />
+              <div class="dining__body">
+                <h4 class="heading-bar">個室食事処「宵月」</h4>
+                <p class="body-text">
+                  落ち着いた和の趣を感じる個室食事処。<br />周りを気にすることなく、大切な方とともに、<br />四季折々の会席料理をご堪能ください。
+                </p>
+              </div>
+            </article>
+            <article class="dining__item js-fade">
+              <img
+                loading="lazy"
+                decoding="async"
+                src="images/dining-hall.png"
+                alt="食事処「灯の間」"
+                width="565"
+                height="318"
+              />
+              <div class="dining__body">
+                <h4 class="heading-bar">食事処「灯の間」</h4>
+                <p class="body-text">
+                  大きな窓から望む庭園と、柔らかな灯りが織りなす開放的な和の空間。<br />四季折々の食材を使用した彩り豊かなお料理を、<br />ビュッフェスタイルでご用意しております。<br />お好きな一皿を心ゆくまで、ゆったりとお愉しみください。
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== 温泉 ========== -->
+      <section class="onsen" id="onsen">
+        <div class="container-wide">
+          <h2 class="sec-title js-fade">
+            温泉<span class="sec-title__en" aria-hidden="true">Hot Spring</span>
+          </h2>
+        </div>
+        <div class="onsen__visual">
+          <img
+            loading="lazy"
+            decoding="async"
+            class="onsen__main-img"
+            src="images/onsen-main.png"
+            alt="森に囲まれた岩造りの露天風呂"
+            width="1438"
+            height="811"
+          />
+          <img
+            loading="lazy"
+            decoding="async"
+            class="onsen__sub-img js-fade"
+            src="images/onsen-source.png"
+            alt="源泉かけ流しの湯口"
+            width="303"
+            height="274"
+          />
+        </div>
+        <div class="container-wide onsen__body">
+          <p class="lead js-fade">自然に抱かれた開放感あふれる露天風呂</p>
+          <p class="body-text js-fade">
+            やわらかな灯りに包まれながら、清らかな川のせせらぎとともに、心ほどける癒しの時間をお過ごしいただけます。<br />源泉かけ流しの湯が日常の喧騒を忘れさせ、あなたを深いくつろぎへと誘います。
+          </p>
+          <a href="../tsukiakari-lower/onsen.html" class="link-arrow js-fade"
+            >温泉・サウナ</a
+          >
+        </div>
+
+        <div class="gallery" aria-label="館内のお風呂">
+          <ul class="gallery__track" id="galleryTrack">
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                src="images/bath01.png"
+                alt="露天風呂"
+                width="500"
+                height="500"
+              />
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                src="images/bath02.png"
+                alt="大浴場"
+                width="500"
+                height="500"
+              />
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                src="images/bath03.png"
+                alt="貸切風呂"
+                width="500"
+                height="500"
+              />
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                src="images/bath04.png"
+                alt="サウナ"
+                width="500"
+                height="500"
+              />
+            </li>
+            <li>
+              <img
+                loading="lazy"
+                decoding="async"
+                src="images/bath05.png"
+                alt="水風呂"
+                width="500"
+                height="500"
+              />
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ========== 宿泊プラン ========== -->
+      <section class="plan" id="plan">
+        <div class="container-wide plan__head">
+          <h2 class="sec-title sec-title--dark js-fade">
+            宿泊プラン<span class="sec-title__en" aria-hidden="true"
+              >Stay Plans</span
+            >
+          </h2>
+          <div class="rating js-fade">
+            <span class="rating__score">4.8</span>
+            <span class="rating__stars" aria-label="5段階中4.8">★★★★★</span>
+            <span class="rating__count">口コミ評価（154件）</span>
+          </div>
+        </div>
+
+        <div class="container">
+          <ul class="plan__list">
+            <li class="plan-card js-fade">
+              <a href="../tsukiakari-lower/reserve.html">
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="images/room-washitsu.png"
+                  alt=""
+                  width="405"
+                  height="287"
+                />
+                <span class="plan-card__tag">温泉重視</span>
+                <h3 class="plan-card__title">何もしない、湯治のような休日</h3>
+                <p class="plan-card__desc">
+                  夜の湯と静かなお部屋を、心ゆくまで。<br />湯めぐりが主役の、身軽なプランです。
+                </p>
+                <div class="plan-card__review">
+                  <p class="plan-card__stars" aria-label="評価5">★★★★★</p>
+                  <p class="plan-card__voice">
+                    「何もしない贅沢を味わえました」
+                  </p>
+                  <p class="plan-card__comment">
+                    窓の外の灯りを眺めるだけで、時間を忘れました。
+                  </p>
+                  <p class="plan-card__user">40代・おひとり様</p>
+                </div>
+                <p class="plan-card__price"><small>1名様1泊</small>¥28,000〜</p>
+                <span class="plan-card__cta">このプランで予約する</span>
+              </a>
+            </li>
+            <li class="plan-card js-fade">
+              <a href="../tsukiakari-lower/reserve.html">
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="images/room-takimi.png"
+                  alt=""
+                  width="405"
+                  height="287"
+                />
+                <span class="plan-card__tag">1泊2食付</span>
+                <h3 class="plan-card__title">月明かりの湯と、季節の会席</h3>
+                <p class="plan-card__desc">
+                  はじめての方へ。お部屋・湯・食事を<br />ひと通り味わえる、基本のプランです。
+                </p>
+                <div class="plan-card__review">
+                  <p class="plan-card__stars" aria-label="評価5">★★★★★</p>
+                  <p class="plan-card__voice">
+                    「夜の露天風呂が忘れられません」
+                  </p>
+                  <p class="plan-card__comment">
+                    月と灯りだけの湯に、心がほどけました。
+                  </p>
+                  <p class="plan-card__user">60代・ご夫婦</p>
+                </div>
+                <p class="plan-card__price"><small>1名様1泊</small>¥32,000〜</p>
+                <span class="plan-card__cta">このプランで予約する</span>
+              </a>
+            </li>
+            <li class="plan-card js-fade">
+              <a href="../tsukiakari-lower/reserve.html">
+                <img
+                  loading="lazy"
+                  decoding="async"
+                  src="images/kaiseki.jpg"
+                  alt=""
+                  width="405"
+                  height="287"
+                />
+                <span class="plan-card__tag">記念日におすすめ</span>
+                <h3 class="plan-card__title">料理長おまかせ特別会席と乾杯</h3>
+                <p class="plan-card__desc">
+                  大切な方と過ごす、特別な日のために。<br />乾杯のお飲み物を添えてお迎えします。
+                </p>
+                <div class="plan-card__review">
+                  <p class="plan-card__stars" aria-label="評価5">★★★★★</p>
+                  <p class="plan-card__voice">
+                    「一品ごとに季節を感じるお料理」
+                  </p>
+                  <p class="plan-card__comment">
+                    器まで美しく、母もとても喜んでいました。
+                  </p>
+                  <p class="plan-card__user">30代・母娘</p>
+                </div>
+                <p class="plan-card__price"><small>1名様1泊</small>¥41,000〜</p>
+                <span class="plan-card__cta">このプランで予約する</span>
+              </a>
+            </li>
+          </ul>
+
+          <div class="benefit js-fade">
+            <p class="benefit__title">
+              <small>公式サイト限定</small>ご予約特典
+            </p>
+            <ul class="benefit__list">
+              <li><span>01</span>最低価格を保証</li>
+              <li><span>02</span>貸切風呂を優先予約</li>
+              <li><span>03</span>ドリンク券プレゼント</li>
+            </ul>
+            <a
+              href="../tsukiakari-lower/reserve.html"
+              class="btn-red benefit__btn"
+              >空室・プランを確認する</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== アクセス ========== -->
+      <section class="access" id="access">
+        <div class="container-wide">
+          <h2 class="sec-title js-fade">
+            アクセス<span class="sec-title__en" aria-hidden="true">Access</span>
+          </h2>
+          <div class="access__inner">
+            <div class="access__map-wrap js-fade">
+              <svg
+                class="access__map"
+                viewBox="0 0 556 614"
+                role="img"
+                aria-label="周辺地図：由布岳、湯布院IC、JR由布院駅、金鱗湖と月明かりの宿 湯の杜の位置"
+              >
+                <defs>
+                  <linearGradient id="mapBg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#03182f" />
+                    <stop offset="1" stop-color="#000d1d" />
+                  </linearGradient>
+                  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#f3d389" />
+                    <stop offset="1" stop-color="#b8893a" />
+                  </linearGradient>
+                </defs>
+                <rect width="556" height="614" fill="url(#mapBg)" />
+                <!-- 等高線（由布岳） -->
+                <g
+                  fill="none"
+                  stroke="#5a6b80"
+                  stroke-opacity=".45"
+                  stroke-width="1"
+                >
+                  <path
+                    d="M300 92c40-40 120-50 180-25s70 70 20 95-150 30-190 5-40-45-10-75z"
+                  />
+                  <path
+                    d="M330 95c30-26 95-32 135-14s45 45 10 62-105 18-135 2-30-28-10-50z"
+                  />
+                  <path
+                    d="M362 98c22-16 62-18 88-6s28 28 4 38-68 10-88-1-20-17-4-31z"
+                  />
+                  <path
+                    d="M393 100c12-8 32-9 46-2s14 14 1 19-35 5-46 0-11-9-1-17z"
+                  />
+                  <path
+                    d="M265 90c55-60 165-75 240-35s75 110 10 140-200 40-250 5-55-70 0-110z"
+                  />
+                  <path d="M240 95c65-80 200-95 280-45" />
+                </g>
+                <!-- 細い道 -->
+                <g
+                  fill="none"
+                  stroke="#a08350"
+                  stroke-opacity=".75"
+                  stroke-width="1.1"
+                >
+                  <path
+                    d="M120 60c20 40 40 60 35 110s30 70 10 120-60 50-50 110 40 60 30 110"
+                  />
+                  <path d="M70 160c40-10 80 5 110 30s70 30 110 20" />
+                  <path
+                    d="M30 320c50-20 90-15 140 10s100 20 140-5 90-10 130 10"
+                  />
+                  <path d="M160 300c10 50 50 80 40 130s-50 70-40 120" />
+                  <path d="M260 330c-10 40 20 70 10 110s-40 60-20 110" />
+                  <path d="M300 280c40 20 80 10 110 40s60 40 110 30" />
+                  <path d="M330 420c30-10 70 0 100 25s70 20 110 5" />
+                  <path d="M100 420c40 10 70 40 110 40s70-30 110-20" />
+                  <path d="M420 330c-10 40 10 70 0 110s-30 60-10 100" />
+                  <path d="M200 540c30-20 70-15 100 5s70 25 100 5" />
+                  <path d="M40 470c30 10 50 40 90 40" />
+                  <path d="M470 480c20 20 40 40 70 45" />
+                  <path d="M120 270c20 10 40 35 70 30" />
+                  <path d="M350 520c10 30 40 50 70 50" />
+                </g>
+                <!-- 川 -->
+                <path
+                  d="M155 0c10 40 55 60 45 110s-40 70-20 120 40 80 10 130-30 80-10 130 30 70 20 124"
+                  fill="none"
+                  stroke="#2f5f8c"
+                  stroke-width="5"
+                  stroke-linecap="round"
+                />
+                <!-- 高速道路 -->
+                <path
+                  d="M118 0C80 80 40 150 40 260s20 240 50 354"
+                  fill="none"
+                  stroke="#a08350"
+                  stroke-width="5"
+                />
+                <path
+                  d="M118 0C80 80 40 150 40 260s20 240 50 354"
+                  fill="none"
+                  stroke="#000d1d"
+                  stroke-width="2"
+                />
+                <!-- 線路 -->
+                <path
+                  d="M0 240c40 40 70 80 90 140s60 120 80 234"
+                  fill="none"
+                  stroke="#e8dcc0"
+                  stroke-width="1.5"
+                  stroke-dasharray="6 5"
+                />
+                <!-- メイン道路（駅→宿） -->
+                <path
+                  d="M156 553c40-55 75-100 125-140s65-80 85-135"
+                  fill="none"
+                  stroke="url(#gold)"
+                  stroke-width="4"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M156 553c-30 22-55 40-72 61"
+                  fill="none"
+                  stroke="url(#gold)"
+                  stroke-width="4"
+                  stroke-linecap="round"
+                  stroke-opacity=".75"
+                />
+                <!-- 金鱗湖 -->
+                <path
+                  d="M378 380c8-12 30-14 42-5s8 24-5 30-28 6-37-3-6-16 0-22z"
+                  fill="#2f5f8c"
+                  opacity=".9"
+                />
+                <!-- IC -->
+                <ellipse
+                  cx="46"
+                  cy="246"
+                  rx="22"
+                  ry="9"
+                  fill="none"
+                  stroke="#a08350"
+                  stroke-width="3"
+                />
+                <!-- ラベル -->
+                <g
+                  fill="#e9c47a"
+                  font-family="'Noto Serif JP',serif"
+                  font-weight="600"
+                >
+                  <line
+                    x1="427"
+                    y1="84"
+                    x2="460"
+                    y2="66"
+                    stroke="#e9c47a"
+                    stroke-width="1.5"
+                  />
+                  <circle cx="427" cy="84" r="3" />
+                  <text x="466" y="70" font-size="19" letter-spacing="2">
+                    由布岳
+                  </text>
+
+                  <line
+                    x1="46"
+                    y1="246"
+                    x2="66"
+                    y2="224"
+                    stroke="#e9c47a"
+                    stroke-width="1.5"
+                  />
+                  <circle cx="46" cy="246" r="3" />
+                  <text x="70" y="220" font-size="17">湯布院IC</text>
+
+                  <line
+                    x1="426"
+                    y1="386"
+                    x2="456"
+                    y2="372"
+                    stroke="#e9c47a"
+                    stroke-width="1.5"
+                  />
+                  <circle cx="426" cy="386" r="3" />
+                  <text x="460" y="376" font-size="18" letter-spacing="1">
+                    金鱗湖
+                  </text>
+
+                  <circle cx="156" cy="553" r="6" />
+                  <line
+                    x1="156"
+                    y1="553"
+                    x2="136"
+                    y2="534"
+                    stroke="#e9c47a"
+                    stroke-width="1.5"
+                  />
+                  <text x="38" y="532" font-size="16">JR由布院駅</text>
+                </g>
+                <!-- 宿の位置 -->
+                <g>
+                  <path
+                    d="M379 270c-8-12-14-20-14-28a14 14 0 0 1 28 0c0 8-6 16-14 28z"
+                    fill="url(#gold)"
+                  />
+                  <circle cx="379" cy="242" r="5" fill="#03182f" />
+                  <text
+                    x="337"
+                    y="310"
+                    fill="#e9c47a"
+                    font-family="'Noto Serif JP',serif"
+                    font-size="15"
+                    font-weight="600"
+                  >
+                    月明かりの宿
+                  </text>
+                  <text
+                    x="454"
+                    y="310"
+                    fill="#e9c47a"
+                    font-family="'Noto Serif JP',serif"
+                    font-size="23"
+                    font-weight="600"
+                  >
+                    湯の杜
+                  </text>
+                  <path
+                    d="M330 324c60-3 125-8 195-22"
+                    fill="none"
+                    stroke="url(#gold)"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <a
+                href="https://maps.google.com/?q=大分県由布市湯布院町川上2178-1"
+                target="_blank"
+                rel="noopener"
+                class="access__gmap"
+                >Google Maps で見る<span aria-hidden="true">↗</span></a
+              >
+            </div>
+
+            <dl class="access__info js-fade">
+              <div class="access__row">
+                <dt>所在地</dt>
+                <dd>〒879-5102　大分県由布市湯布院町川上2178-1</dd>
+              </div>
+              <div class="access__row access__row--line">
+                <dt>電車でお越しの方</dt>
+                <dd>
+                  JR由布院駅より車で約8分。<br />駅までの無料送迎あり（要予約）
+                </dd>
+              </div>
+              <div class="access__row access__row--line">
+                <dt>お車でお越しの方</dt>
+                <dd>
+                  大分自動車道「湯布院IC」より約15分。<br />無料駐車場 20台
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ========== フッター ========== -->
+    <footer class="footer">
+      <div class="container-wide footer__inner">
+        <div class="footer__info">
+          <img
+            loading="lazy"
+            decoding="async"
+            class="footer__logo"
+            src="images/logo.png"
+            alt="月明かりの宿 湯の杜"
+            width="180"
+            height="60"
+          />
+          <p class="footer__catch">自然に抱かれ、心休まる湯宿。</p>
+          <p class="footer__address">
+            〒879-5102　大分県由布市湯布院町川上2178-1<br /><span class="nowrap"
+              >チェックイン 15:00〜</span
+            >　／　<span class="nowrap">チェックアウト 〜10:00</span>
+          </p>
+          <a href="../tsukiakari-lower/reserve.html" class="btn-red footer__btn"
+            >ご予約フォームへ</a
+          >
+          <p class="footer__tel">
+            Tel <a href="tel:0120-123-4567">0120-123-4567</a>
+          </p>
+          <p class="footer__hours">受付時間 9:00〜19:00</p>
+        </div>
+        <nav class="footer__nav">
+          <p class="footer__nav-title">宿について</p>
+          <ul>
+            <li><a href="#rooms">客室</a></li>
+            <li><a href="#cuisine">お食事</a></li>
+            <li><a href="#onsen">温泉</a></li>
+            <li><a href="#plan">宿泊プラン</a></li>
+            <li><a href="../tsukiakari-lower/news.html">お知らせ</a></li>
+            <li><a href="../tsukiakari-lower/sightseeing.html">近隣観光</a></li>
+            <li><a href="#access">アクセス</a></li>
+          </ul>
+        </nav>
+        <nav class="footer__nav">
+          <p class="footer__nav-title">ご案内</p>
+          <ul>
+            <li><a href="#">よくあるご質問</a></li>
+            <li><a href="#">キャンセルポリシー</a></li>
+            <li><a href="#">会社概要</a></li>
+            <li><a href="#">特定商取引法に基づく表記</a></li>
+            <li><a href="#">個人情報保護方針</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="footer__copy"><small>© 2026 月明かりの宿 湯の杜</small></p>
+    </footer>
+
+    <!-- ========== SP：画面下に常に出る予約バー ========== -->
+    <nav class="sp-cta" aria-label="ご予約">
+      <a href="tel:0120-123-4567" class="sp-cta__tel">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"
+          />
+        </svg>
+        電話で予約
+      </a>
+      <a href="../tsukiakari-lower/reserve.html" class="sp-cta__reserve"
+        >空室・料金を見る</a
+      >
+    </nav>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
